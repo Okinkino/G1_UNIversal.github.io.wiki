@@ -10,11 +10,13 @@ Derzeit arbeiten wir sehr hart an diesem Projekt, denn schließlich sollte es si
 
 ## Rollen innerhalb des Teams
 
-Nikolas Hauschka - Koordination von Wiki(Kanban, Contribution Guidelines und GitHub Hosting)
-(eure Rollen)
+* Nikolas Hauschka - Koordination von Wiki (Kanban, Contribution Guidelines und GitHub Hosting)
 
-Julian Unterweger - CSS-Grundlage und Diverses
+* Julian Unterweger - CSS-Grundlage und Diverses
 
+* Nikolaus S. - Reviewing, Testing, Programming
+
+* Stefan ... - **TBA**
 
 (Ich weiß nicht, ob man Kanban hinzufügen muss)
 
