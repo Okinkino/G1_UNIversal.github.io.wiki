@@ -12,7 +12,7 @@ Derzeit arbeiten wir sehr hart an diesem Projekt, denn schließlich sollte es si
 
 Nikolas Hauschka - Koordination von Wiki(Kanban, Contribution Guidelines und GitHub Hosting)
 (eure Rollen)
-
+Julian Unterweger - CSS-Grundlage und Diverses
 
 
 (Ich weiß nicht, ob man Kanban hinzufügen muss)
