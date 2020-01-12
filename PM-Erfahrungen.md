@@ -4,11 +4,11 @@ Aufgrund des hohen Vertrauens, mussten wir keine wirklichen Vereinbarungen schri
 
 ## Veränderungen
 
-Diese wurden per Commitmessage und manchmal über Discord den anderen mitgeteilt. Die restlichen Projektmitglieder konnten anschließend ihre Meinung dazu mitteilen.
+Diese wurden per Commitmessage und manchmal über Discord den anderen mitgeteilt. Die restlichen Projektmitglieder konnten anschließend ihre Meinung dazu äußern.
 
 ## Wann war _Managing Issues and Changes_ eine Unterstützung und wann war es eine Barriere?
 
-Grundsätzlich waren _Issues and Changes_ eine sehr gute Sache, da man auf ganz einfache Weise den anderen mitteilen konnte, was noch zu tun war. Diese konnte man anschließend abhaken und eventuell durch andere Issues ersetzen. Auf diese Weise konnten wir gut zusammen an dem Projekt arbeiten, obwohl wir nicht immer zur gleichen Zeit verfügbar waren. Nachteile gab es nicht wirklich.
+Grundsätzlich waren _Issues and Changes_ eine sehr gute Sache, da man auf ganz einfache Weise den anderen mitteilen konnte, was noch zu tun ist. Die Issues konnte man anschließend abhaken und eventuell durch andere Issues ersetzen. Auf diese Weise konnten wir gut zusammen an dem Projekt arbeiten, obwohl wir nicht immer zur selben Zeit verfügbar waren. Nachteile gab es nicht wirklich.
 
 ## Hat das Team von GitHub profitiert?
 
