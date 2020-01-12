@@ -16,7 +16,7 @@ Derzeit arbeiten wir sehr hart an diesem Projekt, denn schließlich sollte es si
 
 * Nikolaus S. - Reviewing, Testing, Programming
 
-* Stefan ... - **TBA**
+* Stefan CSS, Text
 
 (Ich weiß nicht, ob man Kanban hinzufügen muss)
 
