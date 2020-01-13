@@ -13,3 +13,5 @@ Grundsätzlich waren _Issues and Changes_ eine sehr gute Sache, da man auf ganz 
 ## Hat das Team von GitHub profitiert?
 
 Im Grunde war GitHub schon eine Bereicherung für uns, weil wir uns einen besseren Überblick verschaffen konnten, was noch zu tun war. Des Weiteren ermöglicht GitHub das Arbeiten in verschiedene Richtungen, indem man Branches verwendet, was wir minimal zum Vorteil genutzt haben. Einen Überblick über die Veränderungen kann man ebenfalls leicht behalten.
+
+Prinzipiell war es eine sehr gute Sache, dass man sich einmal mit Git auseinandersetzen musste. Denn gerade Informatikstudenten kommen langfristig schwer um Versionsverwaltungssysteme herum. Issues, Pull Requests, Commits etc. waren sehr sinnvoll einzusetzen. Das Kanban-Board war allerdings bei einem so kleinen Projekt wie dem unsrigen eher schwer verwendbar und von marginalem Nutzen.
