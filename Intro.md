@@ -14,7 +14,7 @@ Derzeit arbeiten wir sehr hart an diesem Projekt, denn schließlich sollte es si
 
 * Julian Unterweger/undyy - CSS-Grundlage und Diverses
 
-* Nikolaus S./ebf1 - Reviewing, Testing, Programming
+* Nikolaus S./ebf1 - Reviewing, Testing, Programming, Texting
 
 * Stefan/st600540 CSS, Textanreicherung
 
