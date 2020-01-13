@@ -17,6 +17,7 @@ Im Grunde war GitHub schon eine Bereicherung für uns, weil wir uns einen besser
 Prinzipiell war es eine sehr gute Sache, dass man sich einmal mit Git auseinandersetzen musste. Denn gerade Informatikstudenten kommen langfristig schwer um Versionsverwaltungssysteme herum. Issues, Pull Requests, Commits etc. waren sehr sinnvoll einzusetzen. Das Kanban-Board war allerdings bei einem so kleinen Projekt wie dem unsrigen eher schwer verwendbar und von marginalem Nutzen.
 
 == Welche Probleme traten beim Projektmanagement auf?
+
 Im Zuge unseres Projekts kam es leider einmal zu einer unguten Situation: Bei Git kann es über das Branching sehr leicht passieren, dass man nicht genau weiß, was der Teamkollege bereits alles in seinem Branch implementiert hat. So passierte es, dass zwei Teamkollegen dasselbe Feature auf unterschiedliche Art implementierten.
 
 Hier ist bei der Kommunikation leider definitiv etwas schiefgelaufen! Ein Lösungsansatz wäre so eine Art Pinwand (allerdings nicht als Kanban-Board, sondern mit einfachen Notizen) auf Github, wo jeder Nachrichten für alle anderen Teamkollegen anpinnen kann oder so in der Art.
