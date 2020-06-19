@@ -10,13 +10,6 @@ Derzeit arbeiten wir sehr hart an diesem Projekt, denn schließlich sollte es si
 
 ## Rollen innerhalb des Teams
 
-* Nikolas Hauschka/okinkino - Koordination von Wiki (Kanban, Contribution Guidelines und GitHub Hosting)
-
-* Julian Unterweger/undyy - CSS-Grundlage und Diverses
-
-* Nikolaus S./ebf1 - Reviewing, Testing, Programming/Coding (JavaScript, HTML), Texting
-
-* Stefan/st600540 CSS, Textanreicherung
 
 ## Unser Kanban
 
